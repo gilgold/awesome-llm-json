@@ -8,6 +8,7 @@ This awesome list is dedicated to resources for using Large Language Models (LLM
 * [Hosted Models](#hosted-models)
 * [Local Models](#local-models)
 * [Python Libraries](#python-libraries)
+* [Repair and Validation](#repair-and-validation)
 * [Blog Articles](#blog-articles)
 * [Videos](#videos) 
 * [Jupyter Notebooks](#jupyter-notebooks)
@@ -117,6 +118,12 @@ Below is a list of hosted API models that support multiple parallel function cal
 [Formatron](https://github.com/Dan-wanna-M/formatron) (MIT) is an efficient and scalable constrained decoding library that enables controlling over language model output format using f-string templates that support regular expressions, context-free grammars, JSON schemas, and Pydantic models. Formatron integrates seamlessly with various model inference libraries.
 
 [Transformers-cfg](https://github.com/epfl-dlab/transformers-CFG) (MIT) extends Hugging Face Transformers with context-free grammar (CFG) support via an EBNF interface. It enables grammar-constrained generation with minimal changes to existing code of transformers and supports JSON mode and JSON Schema.
+
+## Repair and Validation
+
+* [json_repair](https://github.com/mangiucugna/json_repair) is a Python library for repairing malformed output from LLMs, APIs, logs, and user input.
+* [jsonrepair](https://github.com/josdejong/jsonrepair) is a JavaScript library and CLI for repairing invalid documents.
+* [JSONSuture](https://github.com/gilgold/jsonsuture-api) is a hosted deterministic repair API that reports transformations and validates repaired output against JSON Schema.
 
 ## Blog Articles
 
